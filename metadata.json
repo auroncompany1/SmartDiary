@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Geleceğin Hatıra Defteri (Time Capsule Diary)",
+  "description": "A personal time capsule app that records daily audio moments, uses AI for transcription and mood analysis, and resurfaces memories years later for a nostalgic journey.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
